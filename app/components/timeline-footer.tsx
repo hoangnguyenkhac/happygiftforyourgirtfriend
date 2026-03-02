@@ -49,17 +49,17 @@ const TimelineFooter = () => {
     >
       <motion.div variants={textVariants}>
         <Typography variant={isSmallScreen ? 'smallText' : 'p'}>
-          Made with ❤️ by your boyfriend - Koi
+          Made with ❤️ by your future husband - Hoang Khac
         </Typography>
       </motion.div>
       <motion.div variants={textVariants}>
         <Typography variant={isSmallScreen ? 'smallText' : 'p'}>
-          Hope you have a great day!
+          Wishing you a wonderful birthday!
         </Typography>
       </motion.div>
       <motion.div variants={textVariants}>
         <Typography variant={isSmallScreen ? 'smallText' : 'p'}>
-          If you love this, please inbox me and say &#34;Em yêu anh ❤️&#34;
+          If you like it, text me and say &#34;I love you, my husband ❤️&#34;!
         </Typography>
       </motion.div>
     </motion.div>

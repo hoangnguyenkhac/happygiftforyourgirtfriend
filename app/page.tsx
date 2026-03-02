@@ -179,9 +179,9 @@ export default function Home() {
                     >
                       <motion.div variants={textVariants} className={'text-center'}>
                         <Typography variant={isSmallScreen ? 'smallText' : 'p'} className={'leading-tight'}>
-                          Wanna see what I&#39;ve prepared for you?
+                          Bé Changg muốn xem anh đã chuẩn bị gì cho em?
                           <br />
-                          Click the button below!
+                          Nhấn nút bên dưới để xem nhé!
                         </Typography>
                       </motion.div>
                       <motion.div
@@ -189,7 +189,7 @@ export default function Home() {
                         onAnimationComplete={() => setButtonVariants(slideOutButtonVariants)}
                       >
                         <Button onClick={() => setShowTimelineButton(false)}
-                        >Show timeline</Button>
+                        >Xem lịch trình anh chuẩn bị cho em nhé!</Button>
                       </motion.div>
                     </motion.div>
                   )
